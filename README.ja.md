@@ -2,7 +2,7 @@
 
 [English](README.md) | 日本語
 
-Go・FastAPI・Next.js・Postgres で Web アプリを作っています。
+Go・FastAPI・Next.js・Postgres を使い、Claude Code による AI 駆動開発で Web アプリを作っています。RAG チャットボットや画像解析などの AI 機能も取り入れています。
 
 ## プロジェクト
 

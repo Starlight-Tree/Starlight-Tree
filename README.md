@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md)
 
-I build web apps with Go, FastAPI, Next.js and Postgres.
+I build web apps with Go, FastAPI, Next.js and Postgres, using AI-assisted development with Claude Code. Some of them include AI features such as RAG chatbots and image analysis.
 
 ## Projects
 
