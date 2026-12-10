@@ -15,7 +15,9 @@ DocuNavi, JobNavi and ShopOrder are demos set in a fictional world (the planet Z
 | [ShopOrder](https://github.com/Starlight-Tree/ShopOrder) | An ordering app with store pickup, delivery, and sales and stock analytics (chat ordering is backend-only so far) | Go, Next.js, TypeScript, Postgres, Docker Compose |
 | [TownScan](https://github.com/Starlight-Tree/TownScan) | A chat app that finds candidates for new buildings near Paris from 2014 and 2024 aerial photos (a local prototype; accuracy is not measured yet) | Go, Next.js, Postgres, Gemini, Python (building extraction) |
 | [TrendScan](https://github.com/Starlight-Tree/TrendScan) | A one-page site that collects and summarizes tech trends for IT engineers (ranking scores are mock data) | HTML, CSS, JavaScript |
-| [MixSim](https://github.com/Starlight-Tree/MixSim) | A database of material mix recipes and their properties, with a static site to browse, compare and chart them, and a chat for working out a mix (mock chat, fictional values) | Postgres, HTML, CSS, JavaScript |
+| [MixSim](https://github.com/Starlight-Tree/MixSim) | A web app for browsing and comparing material mixes and their properties, with a guide that suggests mixes and a chat for asking in plain language (fictional values) | Next.js, Go, Postgres, Claude API |
+| [BookStore](https://github.com/Starlight-Tree/BookStore) | A fictional online bookstore built as an assignment for the everiGo training program: books, news, a blog, a contact form and accounts (dummy data) | PHP, Laravel, Postgres, React, Docker Compose |
+| [NotebookGallery](https://github.com/Starlight-Tree/NotebookGallery) | A static site that shows my competition (Kaggle, Nishika) and course notebooks with their outputs, in a Colab-like layout | Python, Jinja2, nbformat, GitHub Pages |
 
 ## Certifications
 
