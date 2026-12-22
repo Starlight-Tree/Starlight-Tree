@@ -1,3 +1,5 @@
+<img src="images/banner.jpg" alt="A lone tree on a hill under the Milky Way" width="100%">
+
 # Starlight-Tree
 
 English | [日本語](README.ja.md)
