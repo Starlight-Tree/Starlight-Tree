@@ -1,4 +1,4 @@
-<img src="images/banner.jpg" alt="天の川の下の丘に立つ一本の木" width="100%">
+<img src="images/starlight-tree.jpg" alt="天の川の下の丘に立つ一本の木" width="100%">
 
 # Starlight-Tree
 

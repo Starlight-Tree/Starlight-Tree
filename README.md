@@ -1,4 +1,4 @@
-<img src="images/banner.jpg" alt="A lone tree on a hill under the Milky Way" width="100%">
+<img src="images/starlight-tree.jpg" alt="A lone tree on a hill under the Milky Way" width="100%">
 
 # Starlight-Tree
 
